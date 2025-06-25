@@ -25,7 +25,7 @@ El proyecto se encuentra organizado en directorios separados, cada uno con respo
 - `Driver-Biblioteca/`: Incluye el driver del kernel (`usb_driver_arduino.c`) y la biblioteca en espacio de usuario (`uart_control.c`) para la comunicación UART con el Arduino.
 
 ### 🔌 Hardware utilizado
-- **Microcontrolador:** Arduino UNO clónico.
+- **Microcontrolador:** Arduino UNO.
 - **Conexión:** USB tipo B directa al sistema Linux.
 - **Dispositivo controlado:** Mano robótica calibrada, que traduce caracteres en coordenadas (x, y) para simular escritura sobre una superficie física.
 - **Retroalimentación final:** El Arduino interpreta una señal especial (`END\n`) para marcar la finalización del mensaje y ejecutar una acción visible (como mover a una posición de reposo o activar un LED).
