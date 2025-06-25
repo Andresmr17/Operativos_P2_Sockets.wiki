@@ -3,8 +3,8 @@ El sistema implementado sigue una arquitectura distribuida con múltiples nivele
 
 ### 🧱 Diagrama de capas
 Del modelo propuesto en el enunciado, el proyecto está dividido en las siguientes capas funcionales:
+![Diagrama de capas](https://github.com/Andresmr17/Operativos_P2_Sockets/blob/main/diagrama_capas.png)
 
-![Diagrama de capas](diagrama_capas.png)
   
 Cada capa tiene una responsabilidad específica y se comunica únicamente con las capas adyacentes, garantizando modularidad y separación de responsabilidades.
 
