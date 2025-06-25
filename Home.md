@@ -41,6 +41,4 @@ Guía paso a paso para compilar el driver, ejecutar nodos, servidor y cliente, a
 ### ✅ [Conclusiones](Conclusiones)
 Resumen de resultados alcanzados y aprendizajes. Se destacan la modularidad del sistema, la sincronización entre procesos y la integración entre software y hardware de bajo nivel.
 
----
 
-🔍 Te invitamos a explorar cada página para comprender a fondo cómo se construyó **RoboticTEC**, un sistema funcional que combina programación concurrente, seguridad en la transmisión de datos y control físico de hardware desde Linux.
