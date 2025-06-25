@@ -59,3 +59,15 @@ El sistema se compone de los siguientes módulos:
 
 5. **Arduino:**
    - El Arduino, mediante el archivo `controlador.ino`, recibe caracteres por UART y, usando un mapeo definido en el código, convierte cada letra en coordenadas (x, y). Luego mueve una mano robótica hacia esas posiciones para simular escritura. Al finalizar la palabra, ejecuta una señal indicando que el proceso está completo.
+
+## 🔍 En este proyecto se demuestra:
+
+- La capacidad de implementar un sistema de múltiples capas que incluye: cliente, servidor, procesamiento paralelo, cifrado y hardware.
+
+- La integración de un módulo del kernel de Linux, biblioteca en C y programas en espacio de usuario.
+
+- La ejecución de comunicación segura y transmisión de datos cifrados.
+
+- La sincronización de múltiples procesos en un entorno distribuido.
+
+- El control directo de hardware desde un sistema Linux moderno.
