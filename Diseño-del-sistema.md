@@ -36,4 +36,4 @@ El sistema se ejecuta de la siguiente forma, en orden cronológico:
 
 ### 📦 Diagrama de componentes y flujo de datos
 A continuación se muestra una representación simplificada del sistema y sus comunicaciones:
-![Diagrama de componentes y flujo de datos](componentes_flujo.png)
+![Diagrama de componentes y flujo de datos](https://github.com/Andresmr17/Operativos_P2_Sockets/blob/main/componentes_flujo.png)
