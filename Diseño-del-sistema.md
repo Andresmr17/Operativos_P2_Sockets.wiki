@@ -4,7 +4,7 @@ El sistema implementado sigue una arquitectura distribuida con múltiples nivele
 ### 🧱 Diagrama de capas
 Del modelo propuesto en el enunciado, el proyecto está dividido en las siguientes capas funcionales:
 
-*(Aquí puedes agregar una imagen o esquema del diagrama de capas si lo deseas, usando `![Texto alt](ruta/imagen.png)`)*
+![Diagrama de capas](diagrama_capas.png)
   
 Cada capa tiene una responsabilidad específica y se comunica únicamente con las capas adyacentes, garantizando modularidad y separación de responsabilidades.
 
@@ -36,4 +36,4 @@ El sistema se ejecuta de la siguiente forma, en orden cronológico:
 
 ### 📦 Diagrama de componentes y flujo de datos
 A continuación se muestra una representación simplificada del sistema y sus comunicaciones:
-*(Aquí puedes agregar una imagen o esquema del diagrama de capas si lo deseas, usando `![Texto alt](ruta/imagen.png)`)*
+![Diagrama de componentes y flujo de datos](componentes_flujo.png)
