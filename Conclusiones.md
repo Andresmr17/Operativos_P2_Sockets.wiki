@@ -1,6 +1,6 @@
 ## ✅ Conclusiones
 
-El proyecto **RoboticTEC** logró cumplir satisfactoriamente con los objetivos planteados, estableciendo una comunicación efectiva entre el software del sistema operativo y el hardware físico (Arduino con mano robótica) mediante el desarrollo e integración de un driver personalizado de Linux. Esta capa de bajo nivel permitió controlar el dispositivo y simular escritura física de manera precisa.
+El proyecto logró cumplir satisfactoriamente con los objetivos planteados, estableciendo una comunicación efectiva entre el software del sistema operativo y el hardware físico (Arduino con mano robótica) mediante el desarrollo e integración de un driver personalizado de Linux. Esta capa de bajo nivel permitió controlar el dispositivo y simular escritura física de manera precisa.
 
 Aunque no se implementó un entorno distribuido real, el sistema simula correctamente el paralelismo al ejecutar los nodos de procesamiento en terminales separadas. Esto fue suficiente para demostrar el reparto de carga y la coordinación entre procesos bajo una arquitectura *master–worker*, evidenciando los principios de sistemas distribuidos.
 
